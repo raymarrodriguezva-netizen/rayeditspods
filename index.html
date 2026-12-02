@@ -178,6 +178,18 @@
   .featured li { border-color: rgba(42,10,22,0.14); color: var(--ink); }
   .pkg li .ico { color: var(--burgundy); margin-top: 3px; }
   .pkg .btn { justify-content: center; }
+  .pkg > .btn:last-child { margin-top: auto; }
+  .rates { border-top: 1px solid var(--line); margin-bottom: 22px; }
+  .rate { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .rate b { font-family: var(--head); font-weight: 800; font-size: 18px; text-transform: uppercase; color: var(--burgundy); display: block; }
+  .rate small { display: block; font-size: 13px; color: var(--ink-muted); margin-top: 3px; line-height: 1.45; }
+  .rate .amt { font-family: var(--head); font-weight: 900; font-size: 26px; color: var(--ink); white-space: nowrap; text-align: right; }
+  .rate .amt em { display: block; font-style: normal; font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+  .rates.extras .rate { padding: 10px 0; }
+  .rates.extras .rate span:first-child { font-size: 15px; color: var(--ink-body); }
+  .rates.extras .amt { font-size: 18px; }
+  .extras-head { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--burgundy); margin: 6px 0 4px; }
+  .tbd { color: var(--ink-muted); }
   .growth { background: var(--olivine); color: var(--ink); border-radius: 18px; padding: 22px; margin: -6px 0 28px; }
   .growth h4 { font-family: var(--head); font-weight: 800; font-size: 16px; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 8px; display: flex; gap: 8px; align-items: center; }
   .growth p { font-size: 14px; line-height: 1.55; }
@@ -451,16 +463,16 @@
         <a href="#" class="btn btn-burgundy" onclick="return showPage('pricing')">Learn More</a>
       </div>
       <div class="pkg">
-        <p class="pkg-label">Premium · Growth Engine</p>
-        <h3>The Takeover</h3>
-        <p class="pkg-tagline">Full management. I run your entire show.</p>
-        <div class="pkg-price">$3,500</div>
-        <p class="pkg-period">/month · Priority turnaround</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Up to 8 episodes/month</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in The Amplifier</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Monthly strategy call (60 min)</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Monthly episode topic planning</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>The Growth Layer: guest booking OR podcast pitching</span></li></ul>
-        <a href="#" class="btn btn-outline" onclick="return showPage('pricing')">Learn More</a>
+        <p class="pkg-label">Pay as you go</p>
+        <h3>Per Episode</h3>
+        <p class="pkg-tagline">Just need the edit? Pay per episode.</p>
+        <div class="pkg-price"><span class="tbd">$ &mdash;</span></div>
+        <p class="pkg-period">/episode · audio or video</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Audio-only or audio + video edit</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Add Reels, a thumbnail, or a blog / newsletter</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>No monthly commitment</span></li></ul>
+        <a href="#" class="btn btn-outline" onclick="return showPage('pricing')">See the Breakdown</a>
       </div>
     </div>
-    <div class="center mt-56"><a href="#" class="btn btn-olive" onclick="return showPage('pricing')">See All 5 Packages <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+    <div class="center mt-56"><a href="#" class="btn btn-olive" onclick="return showPage('pricing')">See All Packages <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
   </section>
 
   <section class="pinky">
@@ -556,9 +568,8 @@
           <tr><td>Who edits your show</td><td>Junior editor — rotates constantly</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Me, every single time</td></tr>
           <tr><td>Communication</td><td>Through account managers</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Direct access with me</td></tr>
           <tr><td>Knows your show</td><td>New person = start over every month</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>7 years of experience + your show, inside out</td></tr>
-          <tr><td>Pricing</td><td>$2,000–$5,000+ with agency overhead</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>$790–$3,500 — transparent, always</td></tr>
+          <tr><td>Pricing</td><td>$2,000–$5,000+ with agency overhead</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>$790–$1,900/month or per episode — transparent, always</td></tr>
           <tr><td>Content repurposing</td><td>Rarely included at these prices</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Blog, newsletter, Reels — built in</td></tr>
-          <tr><td>Audience growth</td><td>Not offered</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Built into The Takeover (The Growth Layer)</td></tr>
           <tr><td>How you feel</td><td>Like a client number in a queue</td><td><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Like a priority. Because you are.</td></tr>
         </tbody>
       </table>
@@ -577,13 +588,13 @@
 <div id="page-pricing" class="page">
 
   <div class="marquee alt" aria-hidden="true"><div class="marquee-track">
-    <span>The Warmup</span><span>The Amplifier</span><span>The Takeover</span><span>The Debut</span><span>The Signal Series</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Takeover</span><span>The Debut</span><span>The Signal Series</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Takeover</span><span>The Debut</span><span>The Signal Series</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Takeover</span><span>The Debut</span><span>The Signal Series</span><span>Transparent Pricing, Always</span>
+    <span>The Warmup</span><span>The Amplifier</span><span>The Debut</span><span>Per-Episode Editing</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Debut</span><span>Per-Episode Editing</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Debut</span><span>Per-Episode Editing</span><span>Transparent Pricing, Always</span><span>The Warmup</span><span>The Amplifier</span><span>The Debut</span><span>Per-Episode Editing</span><span>Transparent Pricing, Always</span>
   </div></div>
 
   <section class="page-hero dark on-dark">
     <p class="kicker">The Stage Energy Suite</p>
     <h1 class="h-display">A package for<br>every <span class="script">stage.</span></h1>
-    <p>From your first episode to a fully managed show — here's exactly what you get, every single month.</p>
+    <p>From a single edited episode to a full content machine — here&rsquo;s exactly what you get.</p>
   </section>
 
   <section>
@@ -606,27 +617,16 @@
         <p class="pkg-period">/month · 2-week turnaround</p>
         <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>4 audio + video episodes/month</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Full color correction + video editing</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Filler word removal + audio cleanup</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>3 high-impact Reels per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>YouTube thumbnail per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>SEO show notes + titles + descriptions</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>3 branded social graphics per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Blog post written per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Newsletter written per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>YouTube + Podcast platform management</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Monthly analytics report</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Slack support</span></li></ul>
         <a href="https://calendly.com/rayeditspods/videoeditor" target="_blank" rel="noopener" class="btn btn-burgundy">Book a Discovery Call</a>
-      </div>
-      <div class="pkg">
-        <p class="pkg-label">Premium · Growth Engine</p>
-        <h3>The Takeover</h3>
-        <p class="pkg-tagline">I don't just edit your show. I grow it.</p>
-        <div class="pkg-price">$3,500</div>
-        <p class="pkg-period">/month · Priority turnaround · 3-month minimum</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Up to 8 episodes/month (2/week)</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in The Amplifier</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>1 Carousel per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Monthly episode topic planning</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Monthly 60-min strategy call</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Priority turnaround — always jump the queue</span></li></ul>
-        <div class="growth"><h4><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.02 18.18 21.02 12 17.77 5.82 21.02 7 14.02 2 9.27 8.91 8.26 12 2"/></svg> The Growth Layer</h4><p>2–3 guest bookings OR podcast pitches per month — built in. Agencies charge $1,500–$3,000/month for this alone. Here, it's part of your package.</p></div>
-        <a href="https://calendly.com/rayeditspods/videoeditor" target="_blank" rel="noopener" class="btn btn-outline">Book a Discovery Call</a>
-      </div>
-    </div>
+      </div>    </div>
   </section>
 
   <section class="pinky">
     <div class="split-head">
       <div>
-        <p class="kicker">One-time packages</p>
+        <p class="kicker">One-time &amp; per episode</p>
         <h2 class="h-section">Not ready for monthly? <span class="script">I've got you.</span></h2>
       </div>
-      <p class="intro">Launch packages and limited series options — full production, no ongoing commitment required.</p>
+      <p class="intro">Launch your show with The Debut, or pay per episode — full production, no ongoing commitment required.</p>
     </div>
     <div class="pkg-grid">
       <div class="pkg">
@@ -638,13 +638,20 @@
         <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Strategy + episode planning session</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Notion podcast workflow setup</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Custom cover art + intro/outro music</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Trailer editing</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>First 3–5 episodes fully edited</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>RSS setup + distribution (Apple, Spotify, etc.)</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>SEO show notes + social graphics</span></li></ul>
         <a href="https://calendly.com/rayeditspods/videoeditor" target="_blank" rel="noopener" class="btn btn-outline">Book a Discovery Call</a>
       </div>
-      <div class="pkg">
-        <p class="pkg-label">Standalone Series</p>
-        <h3>The Signal Series</h3>
-        <p class="pkg-tagline">5–8 episodes. Done forever. Works while you sleep.</p>
-        <div class="pkg-price">From $1,500</div>
-        <p class="pkg-period">One-time · 6–8 weeks</p>
-        <ul><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Strategy + episode planning session</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Full audio editing for all episodes</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Branded cover art + intro/outro music</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>SEO show notes per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>2 social media clips per episode</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Distribution or private hosting setup</span></li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Analytics report after launch</span></li></ul>
+      <div class="pkg" id="per-episode">
+        <p class="pkg-label">Pay as you go</p>
+        <h3>Per Episode</h3>
+        <p class="pkg-tagline">Just need the edit? Pay per episode, no monthly commitment.</p>
+        <div class="rates">
+          <div class="rate"><div><b>Audio only</b><small>Filler word &amp; noise removal, mixing &amp; mastering</small></div><div class="amt"><span class="tbd">$ &mdash;</span><em>/episode</em></div></div>
+          <div class="rate"><div><b>Audio + video</b><small>Adds full color correction + video editing</small></div><div class="amt"><span class="tbd">$ &mdash;</span><em>/episode</em></div></div>
+        </div>
+        <p class="extras-head">Extras per episode</p>
+        <div class="rates extras">
+          <div class="rate"><span>3 Reels</span><span class="amt"><span class="tbd">$ &mdash;</span></span></div>
+          <div class="rate"><span>YouTube thumbnail</span><span class="amt"><span class="tbd">$ &mdash;</span></span></div>
+          <div class="rate"><span>Blog post or newsletter</span><span class="amt"><span class="tbd">$ &mdash;</span></span></div>
+        </div>
         <a href="https://calendly.com/rayeditspods/videoeditor" target="_blank" rel="noopener" class="btn btn-outline">Book a Discovery Call</a>
       </div>
     </div>
@@ -661,8 +668,8 @@
       <div class="addon"><b>Additional Reels</b><small>Beyond the 3 included</small></div>
       <div class="addon"><b>TikTok / YouTube Shorts</b><small>Repurposed from episodes</small></div>
       <div class="addon"><b>Email Sequence Writing</b><small>Welcome, nurture, or launch</small></div>
-      <div class="addon"><b>Guest Management</b><small>For Warmup + Amplifier clients</small></div>
-      <div class="addon"><b>Podcast Pitching</b><small>For Warmup + Amplifier clients</small></div>
+      <div class="addon"><b>Guest Management</b><small>Booking guests for your show</small></div>
+      <div class="addon"><b>Podcast Pitching</b><small>Pitching you as a guest on other shows</small></div>
       <div class="addon"><b>Extra IG Carousel Scripts</b><small>Available à la carte</small></div>
       <div class="addon"><b>Strategy Deep-Dive Call</b><small>60-min content strategy session</small></div>
     </div>
